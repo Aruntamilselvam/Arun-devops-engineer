@@ -1,2 +1,2 @@
 # Arun-devops-engineer
-aws practical learn knowledge
+devops practical learn knowledge
